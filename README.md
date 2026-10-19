@@ -1,24 +1,13 @@
 ### Hello! 👋 Welcome to my Profile!
 
-I am Lily Trautman, a Computer Scientist based in Denver, Colorado. I am a highly motivated individual who loves learning new technologies and solving problems. I focus on embedded systems, automating business processes, and analyzing data using several platforms to help organizations make better decisions.
-I have experience with:
 
-Data Cleaning  
-Data Visualization  
-C  
-C++  
-Java / JavaScript  
-Python  
-R  
-Rust  
-SQL  
+I'm a Software Engineer at Max Accel and a MS in Machine Learning and Data Science at Northwestern. I graduated from the University of Denver, as a Computer Science major with minors in Business Administration and Mathematics. I'm passionate about learning new things and solving problems through a technological and interpersonal lens.
 
-I love all the stereotypical Colorado activities: skiing and running! As a Colorado native, I earned my degree from the University of Denver. While completing my undergraduate studies, I served as President of the Computer Science Club (DUCS). During my time with DUCS, I developed a strong passion for both professional development and data science. As a result, I transitioned into data science, beginning with a Business Analyst internship that allowed me to immerse myself in coding and big data. This experience confirmed my passion for using data to solve real problems and help others, motivating me to pursue a Master’s in Data Science beginning in Fall 2026.
+My technical expertise spans software engineering, embedded systems, and business analytics. I excel on solving sophisticated challenges and actualizing a concept.
 
-When I’m not working on projects or studying, you can find me playing the guitar 🎸, drawing ✍️, reading 📖, or exercising. I truly believe it is a privilege to choose your challenges, and every day is a new opportunity to learn and grow!
+Beyond work, I love running and climbing, reading (sci-fi and thrillers are my favorite) , and playing any type of racket sport (Tennis, and Pickleball specifically).
 
-⚡ Fun fact: I am currently training for my first marathon! Cape Cod 2026!
-
+Feel free to explore my projects, check out my hobbiest, or reach out—I'd love to connect!
 
 <!--
 **lilytrautman/lilytrautman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
