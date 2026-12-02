@@ -7,7 +7,7 @@ My technical expertise spans software engineering, embedded systems, and busines
 
 Beyond work, I love running and climbing, reading (sci-fi and thrillers are my favorite) , and playing any type of racket sport (Tennis, and Pickleball specifically).
 
-Feel free to explore my projects, check out my hobbiest, or reach out—I'd love to connect!
+Feel free to explore my projects, check out my hobbies, or reach out—I'd love to connect!
 
 <!--
 **lilytrautman/lilytrautman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
